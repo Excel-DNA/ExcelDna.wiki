@@ -1,5 +1,3 @@
-# Method Registration
-
 ## Introduction
 
 Excel-DNA examines libraries specified in the .dna configuration file by Reflection, and registers appropriate methods with Excel using the `xlfRegister` C API call. The page describes the default registration processing, trouble-shooting and options for customization in the add-in.
