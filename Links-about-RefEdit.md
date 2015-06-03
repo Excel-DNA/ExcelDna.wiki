@@ -1,5 +1,6 @@
 This is a collection of links related to RefEdit range selection functionality:
 * http://blogs.msdn.com/b/gabhan_berry/archive/2008/06/12/net-refedit-control.aspx
+ (the source downloads are no longer available)
 * http://www.codeproject.com/Articles/32805/RefEdit-Emulation-for-NET
 * http://www.codeproject.com/Articles/34425/VS-NET-Excel-Addin-Refedit-Control
 
