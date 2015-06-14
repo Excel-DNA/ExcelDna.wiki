@@ -23,9 +23,6 @@ To override the default SourceLevel, the configuration would look like this:
         </listeners>
       </source>
     </sources>
-    <listeners>
-    ...
-    </listeners>
 </system.diagnostics>
 
 ```
@@ -33,8 +30,39 @@ To override the default SourceLevel, the configuration would look like this:
 ## LogDisplayTraceListener
 
 By default, a LogDisplayTraceListener is added to the Listeners of the ExcelDna.Integration TraceSource. This TraceListener is configured to write event messages to the Excel-DNA LogDisplay form, as follows:
-* 
-* 
+
+```xml
+<configuration>
+  <system.diagnostics>
+    <sources>
+      <!-- By default the TraceSource is configured to source only Warning, Error and Fatal.
+              the configuration can override this by setting switchValue, or create a SourceSwitch. 
+              switchValue is a SourceLevel: Off, Critical, Error, Warning (default), Information, Verbose, All 
+           LogDisplay is only shown if Errors are present.
+      -->
+      <source name="ExcelDna.Integration" switchValue="Verbose">
+        <!--<source name="ExcelDna.Integration" switchName="sourceSwitch"
+        switchType="System.Diagnostics.SourceSwitch">-->
+        <listeners>
+          <!--<remove name="Default" />-->
+          <!--<clear/>-->
+          <add name="LogDisplay" type="ExcelDna.Logging.LogDisplayTraceListener,ExcelDna.Integration">
+            <!-- EventTypeFilter takes a SourceLevel: Off, Critical, Error, Warning (default), Information, Verbose, All -->
+            <filter type="System.Diagnostics.EventTypeFilter" initializeData="All"/>
+          </add>
+          <add name="FileListener" type="System.Diagnostics.TextWriterTraceListener" initializeData="DnaAllTrace.log">
+            <filter type="System.Diagnostics.EventTypeFilter" initializeData="All"/>
+          </add>
+        </listeners>
+      </source>
+    </sources>
+    <!--<switches>
+      <add name="sourceSwitch" value="Warning"/>
+    </switches>  </system.diagnostics>-->
+  </system.diagnostics>
+</configuration>
+```
+
 
 ## Configuration
 
