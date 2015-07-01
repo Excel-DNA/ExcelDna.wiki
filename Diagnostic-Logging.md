@@ -155,7 +155,7 @@ The initializeData attribute of the TextWriteTraceListener can take an absolute 
 
 ### Redirecting to NLog
 
-The [NLog](nlog-project.org) logging framework contains a trace listener class that allows trace events to be directed to an NLog logging target. An example of the configuration for such redirection would be:
+The [NLog](http://nlog-project.org) logging framework contains a trace listener class that allows trace events to be directed to an NLog logging target. An example of the configuration for such redirection would be:
 
 ```xml
 <configSections>
@@ -188,7 +188,7 @@ The [NLog](nlog-project.org) logging framework contains a trace listener class t
 
 ### Redirecting to log4net
 
-To use the log4net library as a trace listener requires a helper class to redirects the event messages.
+To use the [log4net](https://logging.apache.org/log4net/) library as a trace listener requires a helper class to redirects the event messages.
 An implementation of such a redirecting trace listener is the [`Log4NetTraceListener`](https://github.com/Excel-DNA/Samples/blob/master/Logging/Log4NetTraceListener.cs) in the Excel-DNA logging sample.
 
 A configuration for using the `Log4NetTraceListener` would be:
