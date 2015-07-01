@@ -102,6 +102,7 @@ An explicit configuration file that would have exactly the same configuration as
       </source>
     </sources>
   </system.diagnostics>
+</configuration>
 ```
 
 ### Disabling all logging
@@ -116,6 +117,7 @@ This configuration disables all logging, by switching the logging level of the "
       </source>
     </sources>
   </system.diagnostics>
+</configuration>
 ```
 ### Enable Verbose logging
 
@@ -129,6 +131,7 @@ Similarly, the logging level can be increased to log all events:
       </source>
     </sources>
   </system.diagnostics>
+</configuration>
 ```
 
 ### Adding a trace file
@@ -154,6 +157,7 @@ In addition, it removes the "Default" trace listener and sets the "LogDisplay" l
       </source>
     </sources>
   </system.diagnostics>
+</configuration>
 ```
 
 The initializeData attribute of the TextWriteTraceListener can take an absolute path, or a path that is interpreted relative to the location of the .xll.config file. For configuration file packed into the .xll with the ExcelDnaPack utility, this would be some temporary directory, so relative paths should not be used with care in configurations for packed add-ins.
@@ -190,6 +194,7 @@ The [NLog](http://nlog-project.org) logging framework contains a trace listener 
       <logger name="*" minlevel="Warn" writeTo="debugger" />
     </rules>
   </nlog>
+</configuration>
 ```
 
 ### Redirecting to log4net
@@ -230,4 +235,5 @@ A configuration for using the `Log4NetTraceListener` would be:
       <appender-ref ref="DebugAppender" />
     </root>
   </log4net>
+</configuration>
 ```
