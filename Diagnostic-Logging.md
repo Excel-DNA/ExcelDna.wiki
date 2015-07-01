@@ -26,6 +26,7 @@ Excel-DNA defines the `ExcelDna.Integration` TraceSource. By default, this Trace
 
 To override the default SourceLevel, the configuration would look like this:
 ```xml
+<configuration>
 <system.diagnostics>
     <sources>
       <!-- Here we set the least severe SourceLevel that will be logged by the Excel-DNA TraceSource - 
@@ -39,7 +40,7 @@ To override the default SourceLevel, the configuration would look like this:
       </source>
     </sources>
 </system.diagnostics>
-
+</configuration>
 ```
 
 Setting the SourceLevel for the TraceSource is the easiest way to completely switch off logging. The level must be set to a higher value if additional events should be output to any of the TraceListeners.
@@ -89,6 +90,7 @@ If there is no .xll.config configuration file for the add-in, or there are no en
 An explicit configuration file that would have exactly the same configuration as the default (without a configuration file) looks like this:
 
 ```xml
+<configuration>
   <system.diagnostics>
     <sources>
       <source name="ExcelDna.Integration" switchValue="Warning">
@@ -107,6 +109,7 @@ An explicit configuration file that would have exactly the same configuration as
 This configuration disables all logging, by switching the logging level of the "ExcelDna.Integration" TraceSource to Off:
 
 ```xml
+<configuration>
  <system.diagnostics>
     <sources>
       <source name="ExcelDna.Integration" switchValue="Off">
@@ -119,6 +122,7 @@ This configuration disables all logging, by switching the logging level of the "
 Similarly, the logging level can be increased to log all events:
 
 ```xml
+<configuration>
 <system.diagnostics>
     <sources>
       <source name="ExcelDna.Integration" switchValue="All">
@@ -133,6 +137,7 @@ This configuration creates a trace listener that writes all events to a file.
 In addition, it removes the "Default" trace listener and sets the "LogDisplay" level to Off so that no messages are written to the LogDisplay form.
 
 ```xml
+<configuration>
   <system.diagnostics>
     <trace autoflush="false" indentsize="4"/>
     <sources>
@@ -158,6 +163,7 @@ The initializeData attribute of the TextWriteTraceListener can take an absolute 
 The [NLog](http://nlog-project.org) logging framework contains a trace listener class that allows trace events to be directed to an NLog logging target. An example of the configuration for such redirection would be:
 
 ```xml
+<configuration>
 <configSections>
     <section name="nlog" type="NLog.Config.ConfigSectionHandler, NLog"/>
   </configSections>
@@ -194,6 +200,7 @@ An implementation of such a redirecting trace listener is the [`Log4NetTraceList
 A configuration for using the `Log4NetTraceListener` would be:
 
 ```xml
+<configuration>
  <configSections>
     <section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler, log4net" />
   </configSections>
