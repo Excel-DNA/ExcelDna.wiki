@@ -1,3 +1,5 @@
+Sample project with form and range selection: https://github.com/Ron-Ldn/DotNetRefEdit
+
 This is a collection of links related to RefEdit range selection functionality:
 * http://blogs.msdn.com/b/gabhan_berry/archive/2008/06/12/net-refedit-control.aspx
  (the source downloads are no longer available)
