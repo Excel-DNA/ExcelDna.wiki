@@ -1,0 +1,14 @@
+* ExcelDna.Integration
+* ExcelDna.Registration
+* ExcelDna.Registration.VisualBasic
+  *  ExcelDna.Registration
+  *  ExcelDna.Integration
+* ExcelDna.Registration.FSharp
+  *  ExcelDna.Registration
+  *  ExcelDna.Integration
+* ExcelDna.AddIn
+  *  ExcelDna.Integration
+* ExcelDna.Start ???
+
+Future:
+* ExcelDna.IntelliSense
