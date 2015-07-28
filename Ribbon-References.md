@@ -1,0 +1,1 @@
+https://msdn.microsoft.com/en-us/library/cc313070(v=office.12).aspx
