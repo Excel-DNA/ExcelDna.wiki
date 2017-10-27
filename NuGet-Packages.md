@@ -1,5 +1,5 @@
 * [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
-* ExcelDna.Registration
+* [ExcelDna.Registration](https://www.nuget.org/packages/ExcelDna.Registration/)
 * ExcelDna.Registration.VisualBasic
   *  ExcelDna.Registration
   *  ExcelDna.Integration
