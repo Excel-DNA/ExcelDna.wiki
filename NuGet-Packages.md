@@ -9,6 +9,7 @@
   *  [ExcelDna.Registration](https://www.nuget.org/packages/ExcelDna.Registration/)
   *  [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
 * [ExcelDna.IntelliSense](https://www.nuget.org/packages/ExcelDna.IntelliSense/)
+  *  [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
 
 Future:
 * ExcelDna.Start ???
