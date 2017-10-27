@@ -16,6 +16,8 @@
 * [ExcelDna.IntelliSense](https://www.nuget.org/packages/ExcelDna.IntelliSense/)
   *  [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
 
+* [ExcelDna.Interop](https://www.nuget.org/packages/ExcelDna.Interop/)
+
 ---
 
 Future:
