@@ -33,9 +33,9 @@ To override the default SourceLevel, the configuration would look like this:
            options are: 'Off', 'Critical', 'Error', 'Warning', 'Information', 'Verbose' and 'All' -
            the default (if no switchValue setting here) is 'Warning'. 
        -->
-      <source name='ExcelDna.Integration' switchValue='Information'>
+      <source name="ExcelDna.Integration" switchValue="Information">
         <listeners>
-          ...
+          <!-- ... -->
         </listeners>
       </source>
     </sources>
