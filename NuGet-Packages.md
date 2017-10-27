@@ -8,7 +8,7 @@
 * [ExcelDna.Registration.FSharp](https://www.nuget.org/packages/ExcelDna.Registration.FSharp/)
   *  [ExcelDna.Registration](https://www.nuget.org/packages/ExcelDna.Registration/)
   *  [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
-* ExcelDna.Start ???
+* [ExcelDna.IntelliSense](https://www.nuget.org/packages/ExcelDna.IntelliSense/)
 
 Future:
-* ExcelDna.IntelliSense
+* ExcelDna.Start ???
