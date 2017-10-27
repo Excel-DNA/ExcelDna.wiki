@@ -1,4 +1,4 @@
-When the `ExcelDna.AddIn` NuGet package is installed into a project, some additional MSBuild targets are defined. These are used to copy the required .xll native add-in into the output directory, and create single-file packed versions of the add-in.
+When the `ExcelDna.AddIn` NuGet package is installed into a project, some additional MSBuild targets are defined. These are used to copy the required `.xll` native add-in into the output directory, and create single-file packed versions of the add-in.
 
 Installing the package will add a file called `Properties\ExcelDna.Build.props` into the project. This file can be used for basic customization of the additional build steps. `ExcelDna.Build.props` allows the following build properties to be configured:
 
