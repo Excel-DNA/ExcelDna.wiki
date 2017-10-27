@@ -18,6 +18,8 @@
 
 * [ExcelDna.Interop](https://www.nuget.org/packages/ExcelDna.Interop/)
 
+* [ExcelDna.Interop.Dao](https://www.nuget.org/packages/ExcelDna.Interop.Dao/)
+
 ---
 
 Future:
