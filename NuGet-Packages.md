@@ -1,4 +1,5 @@
 * [ExcelDna.AddIn](https://www.nuget.org/packages/ExcelDna.AddIn/)
+  *  [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
 * [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
 * [ExcelDna.Registration](https://www.nuget.org/packages/ExcelDna.Registration/)
 * [ExcelDna.Registration.VisualBasic](https://www.nuget.org/packages/ExcelDna.Registration.VisualBasic/)
@@ -7,8 +8,6 @@
 * [ExcelDna.Registration.FSharp](https://www.nuget.org/packages/ExcelDna.Registration.FSharp/)
   *  [ExcelDna.Registration](https://www.nuget.org/packages/ExcelDna.Registration/)
   *  [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
-* ExcelDna.AddIn
-  *  ExcelDna.Integration
 * ExcelDna.Start ???
 
 Future:
