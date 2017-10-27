@@ -1,4 +1,4 @@
-* ExcelDna.Integration
+* [ExcelDna.Integration](https://www.nuget.org/packages/ExcelDna.Integration/)
 * ExcelDna.Registration
 * ExcelDna.Registration.VisualBasic
   *  ExcelDna.Registration
