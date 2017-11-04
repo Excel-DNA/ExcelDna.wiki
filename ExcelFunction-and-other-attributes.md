@@ -1,17 +1,17 @@
 # ExcelFunctionAttribute
 
-* Name
-* Description
-* Category
-* HelpTopic
-* IsVolatile  (! suffix)
-* IsHidden
-* IsExceptionSafe
-* IsMacroType (# suffix)
-* IsThreadSafe ($ suffix)
-* IsClusterSafe (& suffix)
-* ExplicitRegistration
-* SuppressOverwriteError
+* `Name`
+* `Description`
+* `Category`
+* `HelpTopic`
+* `IsVolatile` (`!` suffix)
+* `IsHidden`
+* `IsExceptionSafe`
+* `IsMacroType` (`#` suffix)
+* `IsThreadSafe` (`$` suffix)
+* `IsClusterSafe` (`&` suffix)
+* `ExplicitRegistration`
+* `SuppressOverwriteError`
 
 ### IsMacroType
 
@@ -39,7 +39,7 @@ My recommendation is to only set `IsMacroType=true` in exceptional cases, when y
 
 ### IsThreadSafe
 
-Setting `IsThreadSafe=true` indicates that a function can safely participate in [Multithreaded recalculcation](https://msdn.microsoft.com/en-us/library/office/bb687899.aspx). This just adds a `$` to the end of the registration string used in the internal call made to `xlfRegister`.
+Setting `IsThreadSafe=true` indicates that a function can safely participate in [Multithreaded recalculation](https://msdn.microsoft.com/en-us/library/office/bb687899.aspx). This just adds a `$` to the end of the registration string used in the internal call made to `xlfRegister`.
 
 ### IsClusterSafe
 
@@ -50,20 +50,20 @@ Setting `IsClusterSafe=true` indicates that a function is a [Cluster Safe Functi
 Setting `IsExceptionSafe=true` indicates that Excel should crash whenever an unhandled exception is thrown.
 It allows some performance optimization by Excel-DNA, but is a feature best ignored. 
 
-# ExcelArgumentAttribute
+# `ExcelArgumentAttribute`
 
-* Name
-* Description
-* AllowReference (R / U datatype in xlfRegister) - Arguments of type object may also receive `ExcelReference`.
+* `Name`
+* `Description`
+* `AllowReference` (R / U datatype in `xlfRegister`) - Arguments of type object may also receive `ExcelReference`.
 
-# ExcelCommandAttribute
+# `ExcelCommandAttribute`
 
-* Name
-* Description - Unused
-* HelpTopic - Unused
-* ShortCut
-* MenuName
-* MenuText
-* IsExceptionSafe
-* ExplicitRegistration
-* SuppressOverwriteError
+* `Name`
+* `Description` (_Unused_)
+* `HelpTopic` (_Unused_)
+* `ShortCut`
+* `MenuName`
+* `MenuText`
+* `IsExceptionSafe`
+* `ExplicitRegistration`
+* `SuppressOverwriteError`
