@@ -6,7 +6,7 @@ Microsoft KB articles on general Excel troubleshooting
 ***
 
 
-Microsoft is quite explicit about not expecting any access to the COM object model from either the function wizard, or an .xll worksheet function (async or not): https://support.microsoft.com/en-us/kb/301443 (sadly no longer available...).
+Microsoft is quite explicit about not expecting any access to the COM object model from either the function wizard, or an .xll worksheet function (async or not): (used to be at https://support.microsoft.com/en-us/kb/301443 but now sadly no longer available...).
 
 	"A function that is defined in an XLL can be called under three circumstances:
 
