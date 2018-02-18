@@ -237,3 +237,19 @@ A configuration for using the `Log4NetTraceListener` would be:
   </log4net>
 </configuration>
 ```
+
+## Adding logging from inside the add-in
+
+```c#
+public void AutoOpen()
+{
+    // Log warnings and errors to the Excel-DNA LogDisplay
+    Trace.Listeners.Add(new LogDisplayTraceListener());
+}
+
+...
+Trace.TraceInformation("Trace information!");
+Trace.TraceWarning("Trace warning!");
+Trace.TraceError("Trace error!");
+...
+```
