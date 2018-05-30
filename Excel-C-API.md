@@ -58,3 +58,6 @@ The help file documents the function in the macro form, but the names and parame
 
 Many of the C API functions have been discussed on the Excel-DNA Google group or elsewhere online, so searching on the [Excel-DNA Google Group](https://groups.google.com/forum/#!forum/exceldna) is a good start.
 
+## Known  Limitations
+
+* `xlfEvaluate`, `xlfGetFormula`, `xlfRegister` string length limitations.
