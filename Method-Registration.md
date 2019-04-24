@@ -21,7 +21,7 @@ There are two optional attributes that you can put into the .dna file that contr
 
 ### ExplicitRegistration option
 
-If your add-in is going to do the registration explicitly (e.g. if you are using the Registration extension library) then you can add the `ExplicitRegisration='true'` tag in the .dna file.
+If your add-in is going to do the registration explicitly (e.g. if you are using the Registration extension library) then you can add the `ExplicitRegistration='true'` tag in the .dna file.
 In this case Excel-DNA will not register any function automatically, and your add-in can do the registration by calling `ExcelIntegration.RegisterDelegates(...)`.
 
 The `ExplicitRegistration` option allows specific methods or libraries to opt out of the default registration processing. Such methods and libraries have to 'explicitly register' by calling one of the `ExcelIntegration.RegisterXXX` methods. 
