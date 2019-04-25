@@ -25,4 +25,4 @@
 * Go back to your Visual Studio and open the project's Properties
 * go to "Debug"
    * Under the "Start Action" -> "Start external program:" - you should already have the 64-bit version of Excel.exe program selected
-   * Now under "Start options" -> "Command line agruments" - instead of `ABC-AddIn.xll` you should use the 64-bit equivalent `ABC-AddIn64.xll` (substitute "ABC" with whatever your XLL project is named).
+   * Now under "Start options" -> "Command line arguments" - instead of the default XLL (e.g. `ABC-AddIn.xll`), you should use the 64-bit equivalent (e.g. `ABC-AddIn64.xll`). Note: "ABC" will usually be the project's name.
