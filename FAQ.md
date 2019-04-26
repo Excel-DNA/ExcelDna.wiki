@@ -13,10 +13,10 @@
     * [Bug in Excel 2016: Excel starts with no default workbook or start page if an XLL is registered](https://social.msdn.microsoft.com/Forums/office/en-US/2bb21bfb-4940-4a68-9656-743ae0b8b4da/bug-in-excel-2016-excel-starts-with-no-default-workbook-or-start-page-if-an-xll-is-registered?forum=exceldev)
 
 #### Q: Run Excel-DNA XLL project via Visual Studio and when Excel starts it shows a message<br>"Microsoft Office has identified a potential security concern.<br>Warning: There is no digital signature available.<br>File Path: ...": 
-**A**: Excel's default security settings will only allow code to be being run from certain locations. To override this, add your XLL output file location to the Trusted Locations list.
+**A**: Excel's default security settings will only allow code to be run from certain locations. To override this, add your XLL output file location to the Trusted Locations list.
 * In Excel's Options, go to "Trust Center" and then click on the "Trust Center Settings..." button. 
 * Go to `Trusted Locations` and then click "Add new location..." button
-* Choose the path corresponding to where the output location of your project .xll binaries. You could also choose your main project folder and tick the "Subfolders of this location are also trusted", assuming the output binaries will be nested somewhere underneath the same project folder.
+* Choose the path corresponding to the output location of your project .xll binaries. You could also choose your main project folder and tick the "Subfolders of this location are also trusted" checkbox, assuming the output binaries will be nested somewhere underneath the same project folder.
 * Click all the necessary OK buttons to confirm till you get back to the main Excel window.
 
 #### Q: Trying to launch my Excel-DNA XLL via Visual Studio and when Excel *64-bit* starts it shows a confirmation dialog:<br>"The file format and extension of _ABC-AddIn_.xll don't match. The file could be corrupted, or unsafe. Unless you trust its source, don't open it. Would you like to open it anyway?"
