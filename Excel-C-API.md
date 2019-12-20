@@ -52,7 +52,12 @@ These are functions like `xlfRegister` and `xlSheetId` that can only be called f
 Most of the `XlCall.xlf... ` function codes refer to regular Excel worksheet functions, like `xlfSum` and is documented in the regular Excel help.
 
 ### Macro functions and commands
-Some information functions like `xlfGet...` and all the `xlc...` function codes refer to Excel 4.0 macro commands and macro sheet functions. These have no updated documentation, but are described in the Excel 4.0 macro help file, available from Microsoft as [Macrofun.exe File Available on Online Services](http://support.microsoft.com/kb/128185) - but this file is not easy to open in Windows 7/8. I also found a copy of this help file converted to a .chm file, kindly made available by Theo Heselmans - [Excel Macro Function Help File](http://www.xceed.be/Blog.nsf/dx/excel-macro-function-help-file-for-windows-7). I've also made a  searchable .pdf version of the [Excel 4 Macro Reference.pdf](https://www.codeplex.com/Download?ProjectName=exceldna&DownloadId=658244).
+Some information functions like `xlfGet...` and all the `xlc...` function codes refer to Excel 4.0 macro commands and macro sheet functions. These have no updated documentation, but are described in the Excel 4.0 macro help file. The online versions from Microsoft are not easily available anymore.
+
+* Excel 4 Macro Help file: (Unzip for the .chm help file - note that you might need Unblock the file under File -> Properties to tell Windows it's safe.) [XLMACR8.zip](https://github.com/Excel-DNA/ExcelDna/files/3989040/XLMACR8.zip)
+
+* The same contents in searchable .pdf format: [Excel 4 Macro Reference.pdf](https://github.com/Excel-DNA/ExcelDna/files/3989034/Excel.4.Macro.Reference.pdf)
+
 
 The help file documents the function in the macro form, but the names and parameters match the usage via the C API. For example, the macro function `GET.CELL(type_num, reference)` is called via the C API as `XlCall.Excel(XlCall.xlfGetCell, 7, myExcelReference)` - where the help file shows that 7 retrieves the number format of a cell. A comprehensive sample of the various `GET.XXX` information functions is available in the Excel-DNA distribution under `Distribution\Samples\GetInfoAddIn.dna` accompanied by the sheet `GetInfoAddIn.xls`.
 
