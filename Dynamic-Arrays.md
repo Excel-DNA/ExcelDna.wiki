@@ -10,6 +10,11 @@
 
 * [ Formula vs Formula2](https://docs.microsoft.com/en-us/office/vba/excel/concepts/cells-and-ranges/range-formula-vs-formula2)
 
+* Bill Jelen links: 
+   * [Intro in Strategic Finance magazine](https://sfmagazine.com/post-entry/november-2018-excel-dynamic-array-functions/)
+   * [An e-book for sale](https://www.mrexcel.com/products/excel-dynamic-arrays-straight-to-the-point-2nd-edition/)
+   * [Youtube video](https://youtu.be/ViSEZLPmRvw)
+
 ### Testing for whether the running Excel instance supports dynamic arrays
 
 ```csharp
