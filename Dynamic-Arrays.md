@@ -26,7 +26,7 @@
             {
                 try
                 {
-                    var result = XlCall.Excel(914, new object[] { 1 }, new object[] { true });
+                    var result = XlCall.Excel(614, new object[] { 1 }, new object[] { true });
                     _supportsDynamicArrays = true;
                 }
                 catch
