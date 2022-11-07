@@ -256,3 +256,13 @@ Trace.TraceError("Trace error!");
 
 ## .NET 6 Note
 This issue suggests there might have to be additional configuration for the logging to work under .NET 6: https://github.com/dotnet/runtime/issues/23937
+
+More here: https://learn.microsoft.com/en-us/dotnet/architecture/modernize-desktop/migrate-modern-applications#migrating-configuration-files
+
+```
+<configSections>
+    <section name="system.diagnostics"
+             type="System.Diagnostics.SystemDiagnosticsSection,
+                   System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"/>
+</configSections>
+```
