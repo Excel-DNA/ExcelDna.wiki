@@ -253,3 +253,6 @@ Trace.TraceWarning("Trace warning!");
 Trace.TraceError("Trace error!");
 ...
 ```
+
+## .NET 6 Note
+This issue suggests there might have to be additional configuration for the logging to work under .NET 6: https://github.com/dotnet/runtime/issues/23937
